@@ -1,0 +1,29 @@
+{
+  "description": "Licensed portrait photos used in clearly marked editorial celebrity spotlights. No customer relationship or endorsement is implied by these images.",
+  "assets": [
+    {
+      "id": "suriya-teachaids",
+      "path": "/celebrity-spotlights/suriya-teachaids.jpg",
+      "source": {
+        "creator": "TeachAIDS",
+        "title": "Suriya - TeachAIDS Recording Session",
+        "license": "CC BY-SA 2.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0/",
+        "page": "https://commons.wikimedia.org/wiki/File:Suriya_-_TeachAIDS_Recording_Session_(13567064165).jpg",
+        "changes": "Resized to a 960-pixel thumbnail."
+      }
+    },
+    {
+      "id": "simbu-audio-launch",
+      "path": "/celebrity-spotlights/simbu-audio-launch.jpg",
+      "source": {
+        "creator": "Dani Charles / Silverscreen Media Inc.",
+        "title": "Simbu at the Inimey Ippadithaan audio launch (cropped)",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+        "page": "https://commons.wikimedia.org/wiki/File:Simbu_At_The_Inimey_Ippadithaan_Audio_Launch_(cropped).jpg",
+        "changes": "Resized to a 960-pixel thumbnail."
+      }
+    }
+  ]
+}

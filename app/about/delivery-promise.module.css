@@ -1,0 +1,59 @@
+.card {
+  transition: transform 0.25s ease, box-shadow 0.25s ease, border-color 0.25s ease;
+}
+
+.photo {
+  aspect-ratio: 3 / 2;
+  margin-bottom: 20px;
+  overflow: hidden;
+  border-radius: 12px;
+  background: var(--secondary-warm-charcoal);
+}
+
+.photo img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center top;
+}
+
+.takeaway img {
+  object-position: center 60%;
+}
+
+.satisfactionSection {
+  padding: clamp(64px, 9vw, 100px) 20px;
+  background: var(--primary-charcoal);
+  text-align: center;
+}
+
+.satisfactionTitle {
+  max-width: 1100px;
+  margin: 0 auto;
+  color: var(--mustard-gold);
+  font-family: Georgia, "Times New Roman", serif;
+  font-size: clamp(36px, 6.4vw, 76px);
+  font-weight: 800;
+  line-height: 1.04;
+  letter-spacing: 0.03em;
+  text-wrap: balance;
+}
+
+@media (hover: hover) {
+  .card:hover {
+    transform: translateY(-3px);
+    border-color: var(--mustard-gold);
+    box-shadow: var(--shadow);
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .card {
+    transition: none;
+  }
+
+  .card:hover {
+    transform: none;
+  }
+}

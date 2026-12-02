@@ -1,0 +1,29 @@
+{
+  "description": "Photo credits and licenses for About page image assets.",
+  "assets": [
+    {
+      "id": "about-tamil-veg-feast",
+      "name": "Tamil Nadu Vegetarian Feast",
+      "path": "/about-tamil-veg-feast.jpg",
+      "source": {
+        "title": "Lunch Menu - Tamil New Year",
+        "creator": "Shantha.prabhu44",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "page": "https://commons.wikimedia.org/wiki/File:Lunch_Menu_-_Tamil_New_Year.jpg"
+      }
+    },
+    {
+      "id": "about-food-delivery-handoff",
+      "name": "Food Delivery Handoff",
+      "path": "/about-food-delivery-handoff.jpg",
+      "source": {
+        "title": "Two men engaging in a cheerful food delivery at an urban doorway",
+        "creator": "Mike Jones",
+        "license": "Pexels Free License",
+        "licenseUrl": "https://www.pexels.com/license/",
+        "page": "https://www.pexels.com/photo/delivery-man-delivering-to-a-client-9461797/"
+      }
+    }
+  ]
+}

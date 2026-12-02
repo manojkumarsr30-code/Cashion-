@@ -1,0 +1,17 @@
+{
+  "description": "Attribution and license for the decorative fire edge video.",
+  "assets": [
+    {
+      "id": "fire-edge",
+      "name": "Decorative Fire Edge",
+      "path": "/fire-edge.mp4",
+      "source": {
+        "title": "A Blazing Fire on Black Background",
+        "creator": "Monsieur Sylvain",
+        "license": "Pexels Free License",
+        "licenseUrl": "https://www.pexels.com/license/",
+        "page": "https://www.pexels.com/video/a-blazing-fire-on-black-background-5659685/"
+      }
+    }
+  ]
+}

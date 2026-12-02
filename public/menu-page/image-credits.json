@@ -1,0 +1,1294 @@
+{
+  "description": "Photo and license attribution for the Home and Menu page image assets.",
+  "sourceCollection": "Wikimedia Commons",
+  "assets": [
+    {
+      "id": "breakfast-idly",
+      "name": "Idly",
+      "category": "Breakfast",
+      "type": "Veg",
+      "path": "/menu-page/breakfast-idly.jpg",
+      "source": {
+        "title": "File:Steamed food (Idly) made with Fox tail Millet (Korralu).jpg",
+        "creator": "Adityamadhav83",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "page": "https://commons.wikimedia.org/wiki/File:Steamed_food_(Idly)_made_with_Fox_tail_Millet_(Korralu).jpg"
+      }
+    },
+    {
+      "id": "breakfast-plain-dosa",
+      "name": "Plain Dosa",
+      "category": "Breakfast",
+      "type": "Veg",
+      "path": "/menu-page/breakfast-plain-dosa.jpg",
+      "source": {
+        "title": "File:Ghee Plain Dosa - CTR Shri Sagar, Bangalore - Karnataka - PXL5202.jpg",
+        "creator": "Harikrishnan N",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "page": "https://commons.wikimedia.org/wiki/File:Ghee_Plain_Dosa_-_CTR_Shri_Sagar,_Bangalore_-_Karnataka_-_PXL5202.jpg"
+      }
+    },
+    {
+      "id": "masala-dosa",
+      "name": "Masala Dosa",
+      "category": "Breakfast",
+      "type": "Veg",
+      "path": "/menu-page/masala-dosa.jpg",
+      "source": {
+        "title": "File:Masala Dosa and vada.jpg",
+        "creator": "Mujeebcpy",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+        "page": "https://commons.wikimedia.org/wiki/File:Masala_Dosa_and_vada.jpg"
+      }
+    },
+    {
+      "id": "breakfast-onion-dosa",
+      "name": "Onion Dosa",
+      "category": "Breakfast",
+      "type": "Veg",
+      "path": "/menu-page/breakfast-onion-dosa.jpg",
+      "source": {
+        "title": "File:Onion dosa.jpg",
+        "creator": "Nithyasrm",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "page": "https://commons.wikimedia.org/wiki/File%3AOnion_dosa.jpg"
+      }
+    },
+    {
+      "id": "breakfast-ghee-roast-dosa",
+      "name": "Ghee Roast Dosa",
+      "category": "Breakfast",
+      "type": "Veg",
+      "path": "/menu-page/breakfast-ghee-roast-dosa.jpg",
+      "source": {
+        "title": "File:Ghee roast dosa on a plate at Indira Gandhi International Airport - July 2026.jpg",
+        "creator": "Dev Jadiya",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "page": "https://commons.wikimedia.org/wiki/File:Ghee_roast_dosa_on_a_plate_at_Indira_Gandhi_International_Airport_-_July_2026.jpg"
+      }
+    },
+    {
+      "id": "breakfast-oothappam",
+      "name": "Oothappam",
+      "category": "Breakfast",
+      "type": "Veg",
+      "path": "/menu-page/breakfast-oothappam.jpg",
+      "source": {
+        "title": "File:Uthappam 3.jpg",
+        "creator": "Yakshitha",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "page": "https://commons.wikimedia.org/wiki/File:Uthappam_3.jpg"
+      }
+    },
+    {
+      "id": "breakfast-onion-oothappam",
+      "name": "Onion Oothappam",
+      "category": "Breakfast",
+      "type": "Veg",
+      "path": "/menu-page/breakfast-onion-oothappam.jpg",
+      "source": {
+        "title": "File:Flavorful Onion Uttapam.jpg",
+        "creator": "Saravanan279",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "page": "https://commons.wikimedia.org/wiki/File:Flavorful_Onion_Uttapam.jpg"
+      }
+    },
+    {
+      "id": "breakfast-pongal",
+      "name": "Pongal",
+      "category": "Breakfast",
+      "type": "Veg",
+      "path": "/menu-page/breakfast-pongal.jpg",
+      "source": {
+        "title": "File:Venpongal.jpg",
+        "creator": "KSweth",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "page": "https://commons.wikimedia.org/wiki/File:Venpongal.jpg"
+      }
+    },
+    {
+      "id": "breakfast-poori-masala",
+      "name": "Poori Masala",
+      "category": "Breakfast",
+      "type": "Veg",
+      "path": "/menu-page/breakfast-poori-masala.jpg",
+      "source": {
+        "title": "File:Carrot poori with poori masala.jpg",
+        "creator": "REVATHY",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "page": "https://commons.wikimedia.org/wiki/File%3ACarrot_poori_with_poori_masala.jpg"
+      }
+    },
+    {
+      "id": "breakfast-ven-pongal",
+      "name": "Ven Pongal",
+      "category": "Breakfast",
+      "type": "Veg",
+      "path": "/menu-page/breakfast-ven-pongal.jpg",
+      "source": {
+        "title": "File:Ven Pongal.jpg",
+        "creator": "Sivasankari",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "page": "https://commons.wikimedia.org/wiki/File:Ven_Pongal.jpg"
+      }
+    },
+    {
+      "id": "breakfast-upma",
+      "name": "Upma",
+      "category": "Breakfast",
+      "type": "Veg",
+      "path": "/menu-page/breakfast-upma.jpg",
+      "source": {
+        "title": "File:Upma..JPG",
+        "creator": "Miansari66",
+        "license": "CC0",
+        "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+        "page": "https://commons.wikimedia.org/wiki/File%3AUpma..JPG"
+      }
+    },
+    {
+      "id": "breakfast-podi-idly",
+      "name": "Podi Idly",
+      "category": "Breakfast",
+      "type": "Veg",
+      "path": "/menu-page/breakfast-podi-idly.jpg",
+      "source": {
+        "title": "File:Podi Idly.JPG",
+        "creator": "Karthik Sridhar",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "page": "https://commons.wikimedia.org/wiki/File%3APodi_Idly.JPG"
+      }
+    },
+    {
+      "id": "idli-vada",
+      "name": "Idli & Vada",
+      "category": "Breakfast",
+      "type": "Veg",
+      "path": "/menu-page/idli-vada.jpg",
+      "source": {
+        "title": "File:South Indian Breakast Idli Vada Sambar Chutney.JPG",
+        "creator": "Saind147",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "page": "https://commons.wikimedia.org/wiki/File%3ASouth_Indian_Breakast_Idli_Vada_Sambar_Chutney.JPG"
+      }
+    },
+    {
+      "id": "chicken-65",
+      "name": "Chicken 65",
+      "category": "Starters",
+      "type": "Non-Veg",
+      "path": "/menu-page/chicken-65.jpg",
+      "source": {
+        "title": "File:Chicken 65 using curd.JPG",
+        "creator": "Nithyasrm",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "page": "https://commons.wikimedia.org/wiki/File:Chicken_65_using_curd.JPG"
+      }
+    },
+    {
+      "id": "starters-chicken-lollipop",
+      "name": "Chicken Lollipop",
+      "category": "Starters",
+      "type": "Non-Veg",
+      "path": "/menu-page/starters-chicken-lollipop.jpg",
+      "source": {
+        "title": "File:CHICKEN LOLLIPOP.jpg",
+        "creator": "Satadaldas1966",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "page": "https://commons.wikimedia.org/wiki/File:CHICKEN_LOLLIPOP.jpg"
+      }
+    },
+    {
+      "id": "starters-pepper-chicken",
+      "name": "Pepper Chicken",
+      "category": "Starters",
+      "type": "Non-Veg",
+      "path": "/menu-page/starters-pepper-chicken.jpg",
+      "source": {
+        "title": "Pepper Chicken",
+        "creator": "rovingI",
+        "license": "CC BY 2.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/2.0/",
+        "page": "https://www.flickr.com/photos/70522326@N00/869566714"
+      }
+    },
+    {
+      "id": "starters-chicken-tikka",
+      "name": "Chicken Tikka",
+      "category": "Starters",
+      "type": "Non-Veg",
+      "path": "/menu-page/starters-chicken-tikka.jpg",
+      "source": {
+        "title": "File:Chicken Tikka-Mangalore-Karnataka-DSC001.jpg",
+        "creator": "Yakshitha",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "page": "https://commons.wikimedia.org/wiki/File:Chicken_Tikka-Mangalore-Karnataka-DSC001.jpg"
+      }
+    },
+    {
+      "id": "starters-gobi-65",
+      "name": "Gobi 65",
+      "category": "Starters",
+      "type": "Veg",
+      "path": "/menu-page/starters-gobi-65.jpg",
+      "source": {
+        "title": "File:Gobi 65 (cauliflower fry).jpg",
+        "creator": "Alvinjesusyouth",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "page": "https://commons.wikimedia.org/wiki/File:Gobi_65_(cauliflower_fry).jpg"
+      }
+    },
+    {
+      "id": "starters-paneer-65",
+      "name": "Paneer 65",
+      "category": "Starters",
+      "type": "Veg",
+      "path": "/menu-page/starters-paneer-65.jpg",
+      "source": {
+        "title": "File:Paneer 65.jpg",
+        "creator": "Jinymystery",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "page": "https://commons.wikimedia.org/wiki/File:Paneer_65.jpg"
+      }
+    },
+    {
+      "id": "starters-crispy-corn",
+      "name": "Crispy Corn",
+      "category": "Starters",
+      "type": "Veg",
+      "path": "/menu-page/starters-crispy-corn.jpg",
+      "source": {
+        "title": "File:Crispy corn made by me.jpg",
+        "creator": "YKanchan07",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "page": "https://commons.wikimedia.org/wiki/File:Crispy_corn_made_by_me.jpg"
+      }
+    },
+    {
+      "id": "starters-chilli-paneer",
+      "name": "Chilli Paneer",
+      "category": "Starters",
+      "type": "Veg",
+      "path": "/menu-page/starters-chilli-paneer.jpg",
+      "source": {
+        "title": "File:A full plate chilli paneer in Kolkata, West Bengal.jpg",
+        "creator": "Billjones94",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "page": "https://commons.wikimedia.org/wiki/File:A_full_plate_chilli_paneer_in_Kolkata,_West_Bengal.jpg"
+      }
+    },
+    {
+      "id": "paneer-tikka",
+      "name": "Paneer Tikka",
+      "category": "Starters",
+      "type": "Veg",
+      "path": "/menu-page/paneer-tikka.jpg",
+      "source": {
+        "title": "File:Paneertikkaindia.jpg",
+        "creator": "kspoddar",
+        "license": "CC BY-SA 2.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+        "page": "https://commons.wikimedia.org/wiki/File:Paneertikkaindia.jpg"
+      }
+    },
+    {
+      "id": "chicken-biryani",
+      "name": "Chicken Biryani",
+      "category": "Biryani",
+      "type": "Non-Veg",
+      "path": "/menu-page/chicken-biryani.jpg",
+      "source": {
+        "title": "File:Chicken Biryani (5560885268).jpg",
+        "creator": "Charles Haynes from Hobart, Australia",
+        "license": "CC BY-SA 2.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+        "page": "https://commons.wikimedia.org/wiki/File:Chicken_Biryani_(5560885268).jpg"
+      }
+    },
+    {
+      "id": "biryani-mutton-biryani",
+      "name": "Mutton Biryani",
+      "category": "Biryani",
+      "type": "Non-Veg",
+      "path": "/menu-page/biryani-mutton-biryani.jpg",
+      "source": {
+        "title": "File:Pista house mutton biryani.jpg",
+        "creator": "Manyamgrains",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "page": "https://commons.wikimedia.org/wiki/File:Pista_house_mutton_biryani.jpg"
+      }
+    },
+    {
+      "id": "biryani-egg-biryani",
+      "name": "Egg Biryani",
+      "category": "Biryani",
+      "type": "Non-Veg",
+      "path": "/menu-page/biryani-egg-biryani.jpg",
+      "source": {
+        "title": "File:Egg Biryani.jpg",
+        "creator": "Skasturee",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+        "page": "https://commons.wikimedia.org/wiki/File%3AEgg_Biryani.jpg"
+      }
+    },
+    {
+      "id": "biryani-chicken-65-biryani",
+      "name": "Chicken 65 Biryani",
+      "category": "Biryani",
+      "type": "Non-Veg",
+      "path": "/menu-page/biryani-chicken-65-biryani.jpg",
+      "source": {
+        "title": "File:Chicken 65 Biryani.jpg",
+        "creator": "Nycexploring",
+        "license": "CC0",
+        "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+        "page": "https://commons.wikimedia.org/wiki/File:Chicken_65_Biryani.jpg"
+      }
+    },
+    {
+      "id": "biryani-pepper-chicken-biryani",
+      "name": "Pepper Chicken Biryani",
+      "category": "Biryani",
+      "type": "Non-Veg",
+      "path": "/menu-page/biryani-pepper-chicken-biryani.jpg",
+      "source": {
+        "title": "File:Khao mok kai (chicken biryani), Bangkok, 2018-10-09.jpg",
+        "creator": "Bitterschoko",
+        "license": "CC0",
+        "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+        "page": "https://commons.wikimedia.org/wiki/File%3AKhao_mok_kai_(chicken_biryani)%2C_Bangkok%2C_2018-10-09.jpg"
+      },
+      "note": "No pepper chicken biryani photo could be verified; using a distinct chicken biryani photo (Khao mok kai) as the closest available match."
+    },
+    {
+      "id": "biryani-veg-biryani",
+      "name": "Veg Biryani",
+      "category": "Biryani",
+      "type": "Veg",
+      "path": "/menu-page/biryani-veg-biryani.jpg",
+      "source": {
+        "title": "File:Veg biryani 02.jpg",
+        "creator": "Vis M",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "page": "https://commons.wikimedia.org/wiki/File:Veg_biryani_02.jpg"
+      }
+    },
+    {
+      "id": "biryani-mushroom-biryani",
+      "name": "Mushroom Biryani",
+      "category": "Biryani",
+      "type": "Veg",
+      "path": "/menu-page/biryani-mushroom-biryani.jpg",
+      "source": {
+        "title": "File:MushroomBiryani.jpg",
+        "creator": "MounikaDA",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "page": "https://commons.wikimedia.org/wiki/File:MushroomBiryani.jpg"
+      }
+    },
+    {
+      "id": "biryani-plain-biryani",
+      "name": "Plain Biryani",
+      "category": "Biryani",
+      "type": "Veg",
+      "path": "/menu-page/biryani-plain-biryani.jpg",
+      "source": {
+        "title": "File:Plain Biryani.jpg",
+        "creator": "Deepak Official Id",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "page": "https://commons.wikimedia.org/wiki/File:Plain_Biryani.jpg"
+      }
+    },
+    {
+      "id": "main-course-chicken-curry",
+      "name": "Chicken Curry",
+      "category": "Main Course",
+      "type": "Non-Veg",
+      "path": "/menu-page/main-course-chicken-curry.jpg",
+      "source": {
+        "title": "File:Home made Chicken curry.jpg",
+        "creator": "Medhi jyoti",
+        "license": "CC BY 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+        "page": "https://commons.wikimedia.org/wiki/File:Home_made_Chicken_curry.jpg"
+      }
+    },
+    {
+      "id": "main-course-mutton-curry",
+      "name": "Mutton Curry",
+      "category": "Main Course",
+      "type": "Non-Veg",
+      "path": "/menu-page/main-course-mutton-curry.jpg",
+      "source": {
+        "title": "File:Mutton curry with butter naan, Kolkata - West Bengal - DSC 0050.jpg",
+        "creator": "TAPAS KUMAR HALDER",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "page": "https://commons.wikimedia.org/wiki/File:Mutton_curry_with_butter_naan,_Kolkata_-_West_Bengal_-_DSC_0050.jpg"
+      }
+    },
+    {
+      "id": "main-course-pepper-chicken-gravy",
+      "name": "Pepper Chicken Gravy",
+      "category": "Main Course",
+      "type": "Non-Veg",
+      "path": "/menu-page/main-course-pepper-chicken-gravy.jpg",
+      "source": {
+        "title": "File:Doi Morich Chicken.jpg",
+        "creator": "Sapphiredaze1986",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "page": "https://commons.wikimedia.org/wiki/File%3ADoi_Morich_Chicken.jpg"
+      }
+    },
+    {
+      "id": "main-course-chicken-chettinad",
+      "name": "Chicken Chettinad",
+      "category": "Main Course",
+      "type": "Non-Veg",
+      "path": "/menu-page/main-course-chicken-chettinad.jpg",
+      "source": {
+        "title": "File:ChickenChettinad.JPG",
+        "creator": "Maccess Corporation",
+        "license": "CC BY-SA 2.5",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.5",
+        "page": "https://commons.wikimedia.org/wiki/File:ChickenChettinad.JPG"
+      }
+    },
+    {
+      "id": "main-course-paneer-butter-masala",
+      "name": "Paneer Butter Masala",
+      "category": "Main Course",
+      "type": "Veg",
+      "path": "/menu-page/main-course-paneer-butter-masala.jpg",
+      "source": {
+        "title": "File:Paneer butter masala 2.jpg",
+        "creator": "Gannu03",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "page": "https://commons.wikimedia.org/wiki/File:Paneer_butter_masala_2.jpg"
+      }
+    },
+    {
+      "id": "main-course-mushroom-masala",
+      "name": "Mushroom Masala",
+      "category": "Main Course",
+      "type": "Veg",
+      "path": "/menu-page/main-course-mushroom-masala.jpg",
+      "source": {
+        "title": "File:Mirch Masala, Southall, London (3525502357).jpg",
+        "creator": "Ewan Munro from London, UK",
+        "license": "CC BY-SA 2.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+        "page": "https://commons.wikimedia.org/wiki/File%3AMirch_Masala%2C_Southall%2C_London_(3525502357).jpg"
+      }
+    },
+    {
+      "id": "main-course-dal-fry",
+      "name": "Dal Fry",
+      "category": "Main Course",
+      "type": "Veg",
+      "path": "/menu-page/main-course-dal-fry.jpg",
+      "source": {
+        "title": "File:Dal Fry (15295329183).jpg",
+        "creator": "Yummy O Yummy",
+        "license": "CC BY 2.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+        "page": "https://commons.wikimedia.org/wiki/File:Dal_Fry_(15295329183).jpg"
+      }
+    },
+    {
+      "id": "main-course-mixed-vegetable-curry",
+      "name": "Mixed Vegetable Curry",
+      "category": "Main Course",
+      "type": "Veg",
+      "path": "/menu-page/main-course-mixed-vegetable-curry.jpg",
+      "source": {
+        "title": "File:Mixed vegetable curry 2.jpg",
+        "creator": "Dolon Prova",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "page": "https://commons.wikimedia.org/wiki/File:Mixed_vegetable_curry_2.jpg"
+      }
+    },
+    {
+      "id": "butter-chicken",
+      "name": "Butter Chicken",
+      "category": "Main Course",
+      "type": "Non-Veg",
+      "path": "/menu-page/butter-chicken.jpg",
+      "source": {
+        "title": "File:Butter chicken, chickpeas, and rice in a takeout container.jpg",
+        "creator": "Ser Amantio di Nicolao",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "page": "https://commons.wikimedia.org/wiki/File:Butter_chicken,_chickpeas,_and_rice_in_a_takeout_container.jpg"
+      }
+    },
+    {
+      "id": "fish-curry",
+      "name": "Fish Curry",
+      "category": "Main Course",
+      "type": "Non-Veg",
+      "path": "/menu-page/fish-curry.jpg",
+      "source": {
+        "title": "File:Kason Pora Fish Curry (22237117385).jpg",
+        "creator": "Abhinaba Basu from Redmond, United States",
+        "license": "CC BY 2.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+        "page": "https://commons.wikimedia.org/wiki/File:Kason_Pora_Fish_Curry_(22237117385).jpg"
+      }
+    },
+    {
+      "id": "chinese-chicken-fried-rice",
+      "name": "Chicken Fried Rice",
+      "category": "Chinese",
+      "type": "Non-Veg",
+      "path": "/menu-page/chinese-chicken-fried-rice.jpg",
+      "source": {
+        "title": "File:Siam Fried Rice with Chicken by Papaya, Hove.jpg",
+        "creator": "Andy Li",
+        "license": "CC0",
+        "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+        "page": "https://commons.wikimedia.org/wiki/File:Siam_Fried_Rice_with_Chicken_by_Papaya,_Hove.jpg"
+      }
+    },
+    {
+      "id": "chinese-egg-fried-rice",
+      "name": "Egg Fried Rice",
+      "category": "Chinese",
+      "type": "Non-Veg",
+      "path": "/menu-page/chinese-egg-fried-rice.jpg",
+      "source": {
+        "title": "File:Egg FriedRice-Home-AndhraPradesh-003.jpg",
+        "creator": "M N Swarna",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "page": "https://commons.wikimedia.org/wiki/File:Egg_FriedRice-Home-AndhraPradesh-003.jpg"
+      }
+    },
+    {
+      "id": "veg-fried-rice",
+      "name": "Veg Fried Rice",
+      "category": "Chinese",
+      "type": "Veg",
+      "path": "/menu-page/veg-fried-rice.jpg",
+      "source": {
+        "title": "File:Fried rice (veg).JPG",
+        "creator": "Bhaskaranaidu",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "page": "https://commons.wikimedia.org/wiki/File%3AFried_rice_(veg).JPG"
+      }
+    },
+    {
+      "id": "chinese-chicken-noodles",
+      "name": "Chicken Noodles",
+      "category": "Chinese",
+      "type": "Non-Veg",
+      "path": "/menu-page/chinese-chicken-noodles.jpg",
+      "source": {
+        "title": "File:Green chicken noodles.jpg",
+        "creator": "Alharomain354",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "page": "https://commons.wikimedia.org/wiki/File:Green_chicken_noodles.jpg"
+      }
+    },
+    {
+      "id": "chinese-egg-noodles",
+      "name": "Egg Noodles",
+      "category": "Chinese",
+      "type": "Non-Veg",
+      "path": "/menu-page/chinese-egg-noodles.jpg",
+      "source": {
+        "title": "File:Egg Noodles with Manchrian.jpg",
+        "creator": "Mrudit161187",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "page": "https://commons.wikimedia.org/wiki/File%3AEgg_Noodles_with_Manchrian.jpg"
+      }
+    },
+    {
+      "id": "chinese-veg-noodles",
+      "name": "Veg Noodles",
+      "category": "Chinese",
+      "type": "Veg",
+      "path": "/menu-page/chinese-veg-noodles.jpg",
+      "source": {
+        "title": "File:Veg noodles 2.jpg",
+        "creator": "Yakshitha",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "page": "https://commons.wikimedia.org/wiki/File:Veg_noodles_2.jpg"
+      }
+    },
+    {
+      "id": "chinese-chicken-manchurian",
+      "name": "Chicken Manchurian",
+      "category": "Chinese",
+      "type": "Non-Veg",
+      "path": "/menu-page/chinese-chicken-manchurian.jpg",
+      "source": {
+        "title": "File:Chicken manchurian 02.JPG",
+        "creator": "Turbo1232112321",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "page": "https://commons.wikimedia.org/wiki/File:Chicken_manchurian_02.JPG"
+      }
+    },
+    {
+      "id": "chinese-gobi-manchurian",
+      "name": "Gobi Manchurian",
+      "category": "Chinese",
+      "type": "Veg",
+      "path": "/menu-page/chinese-gobi-manchurian.jpg",
+      "source": {
+        "title": "File:Gobi Manchurian 2.jpg",
+        "creator": "Yakshitha",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "page": "https://commons.wikimedia.org/wiki/File:Gobi_Manchurian_2.jpg"
+      }
+    },
+    {
+      "id": "south-indian-parotta",
+      "name": "Parotta",
+      "category": "South Indian",
+      "type": "Veg",
+      "path": "/menu-page/south-indian-parotta.jpg",
+      "source": {
+        "title": "File:Tuticorin-Parotta.jpg",
+        "creator": "Dineshkumar Ponnusamy",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "page": "https://commons.wikimedia.org/wiki/File:Tuticorin-Parotta.jpg"
+      }
+    },
+    {
+      "id": "south-indian-chicken-kothu-parotta",
+      "name": "Chicken Kothu Parotta",
+      "category": "South Indian",
+      "type": "Non-Veg",
+      "path": "/menu-page/south-indian-chicken-kothu-parotta.jpg",
+      "source": {
+        "title": "File:Chicken Kothu Parotta.jpg",
+        "creator": "Thamizhpparithi Maari",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "page": "https://commons.wikimedia.org/wiki/File:Chicken_Kothu_Parotta.jpg"
+      }
+    },
+    {
+      "id": "south-indian-egg-kothu-parotta",
+      "name": "Egg Kothu Parotta",
+      "category": "South Indian",
+      "type": "Non-Veg",
+      "path": "/menu-page/south-indian-egg-kothu-parotta.jpg",
+      "source": {
+        "title": "File:Kothu parotta, Pride street food of Tamil Nadu and Srilanka.jpg",
+        "creator": "Sowmiyalakshmanan",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "page": "https://commons.wikimedia.org/wiki/File:Kothu_parotta,_Pride_street_food_of_Tamil_Nadu_and_Srilanka.jpg"
+      }
+    },
+    {
+      "id": "south-indian-veg-kothu-parotta",
+      "name": "Veg Kothu Parotta",
+      "category": "South Indian",
+      "type": "Veg",
+      "path": "/menu-page/south-indian-veg-kothu-parotta.jpg",
+      "source": {
+        "title": "File:Veg Kothu Parotta served in Tamil Nadu (cropped).JPG",
+        "creator": "KARTY JazZ",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "page": "https://commons.wikimedia.org/wiki/File:Veg_Kothu_Parotta_served_in_Tamil_Nadu_(cropped).JPG"
+      }
+    },
+    {
+      "id": "south-indian-appam",
+      "name": "Appam",
+      "category": "South Indian",
+      "type": "Veg",
+      "path": "/menu-page/south-indian-appam.jpg",
+      "source": {
+        "title": "File:Appam (Kerala dish).jpg",
+        "creator": "Asif Saleh",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "page": "https://commons.wikimedia.org/wiki/File%3AAppam_(Kerala_dish).jpg"
+      }
+    },
+    {
+      "id": "south-indian-idiyappam",
+      "name": "Idiyappam",
+      "category": "South Indian",
+      "type": "Veg",
+      "path": "/menu-page/south-indian-idiyappam.jpg",
+      "source": {
+        "title": "File:Idiyappam 02.jpg",
+        "creator": "Vis M",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "page": "https://commons.wikimedia.org/wiki/File:Idiyappam_02.jpg"
+      }
+    },
+    {
+      "id": "south-indian-kal-dosa",
+      "name": "Kal Dosa",
+      "category": "South Indian",
+      "type": "Veg",
+      "path": "/menu-page/south-indian-kal-dosa.jpg",
+      "source": {
+        "title": "File:Kal Dosa.jpg",
+        "creator": "Kalaiyarasiselvam",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "page": "https://commons.wikimedia.org/wiki/File:Kal_Dosa.jpg"
+      }
+    },
+    {
+      "id": "south-indian-chapati",
+      "name": "Chapati",
+      "category": "South Indian",
+      "type": "Veg",
+      "path": "/menu-page/south-indian-chapati.jpg",
+      "source": {
+        "title": "File:Chapati making at the Chokhi Dhani Resort Panchkula 08.jpg",
+        "creator": "Kritzolina",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "page": "https://commons.wikimedia.org/wiki/File:Chapati_making_at_the_Chokhi_Dhani_Resort_Panchkula_08.jpg"
+      }
+    },
+    {
+      "id": "snacks-samosa",
+      "name": "Samosa",
+      "category": "Snacks",
+      "type": "Veg",
+      "path": "/menu-page/snacks-samosa.jpg",
+      "source": {
+        "title": "File:Samosa (Home Made) or Singara.jpg",
+        "creator": "Rafiur Islam Bangladesh",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "page": "https://commons.wikimedia.org/wiki/File:Samosa_(Home_Made)_or_Singara.jpg"
+      }
+    },
+    {
+      "id": "snacks-onion-pakoda",
+      "name": "Onion Pakoda",
+      "category": "Snacks",
+      "type": "Veg",
+      "path": "/menu-page/snacks-onion-pakoda.jpg",
+      "source": {
+        "title": "File:Onion Pakoda 1.jpg",
+        "creator": "Yakshitha",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "page": "https://commons.wikimedia.org/wiki/File:Onion_Pakoda_1.jpg"
+      }
+    },
+    {
+      "id": "snacks-vegetable-cutlet",
+      "name": "Vegetable Cutlet",
+      "category": "Snacks",
+      "type": "Veg",
+      "path": "/menu-page/snacks-vegetable-cutlet.jpg",
+      "source": {
+        "title": "File:Vegetable-cutlet.jpg",
+        "creator": "Sarojinir",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "page": "https://commons.wikimedia.org/wiki/File:Vegetable-cutlet.jpg"
+      }
+    },
+    {
+      "id": "snacks-chicken-roll",
+      "name": "Chicken Roll",
+      "category": "Snacks",
+      "type": "Non-Veg",
+      "path": "/menu-page/snacks-chicken-roll.jpg",
+      "source": {
+        "title": "File:Chicken roll 2.jpg",
+        "creator": "Harpreet 712",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "page": "https://commons.wikimedia.org/wiki/File%3AChicken_roll_2.jpg"
+      }
+    },
+    {
+      "id": "snacks-egg-puff",
+      "name": "Egg Puff",
+      "category": "Snacks",
+      "type": "Non-Veg",
+      "path": "/menu-page/snacks-egg-puff.jpg",
+      "source": {
+        "title": "File:Egg Puff1.jpg",
+        "creator": "Affaf Ali",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "page": "https://commons.wikimedia.org/wiki/File%3AEgg_Puff1.jpg"
+      }
+    },
+    {
+      "id": "snacks-french-fries",
+      "name": "French Fries",
+      "category": "Snacks",
+      "type": "Veg",
+      "path": "/menu-page/snacks-french-fries.jpg",
+      "source": {
+        "title": "File:French Fries.JPG",
+        "creator": "StockSnap",
+        "license": "CC0",
+        "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+        "page": "https://commons.wikimedia.org/wiki/File:French_Fries.JPG"
+      }
+    },
+    {
+      "id": "snacks-masala-vada",
+      "name": "Masala Vada",
+      "category": "Snacks",
+      "type": "Veg",
+      "path": "/menu-page/snacks-masala-vada.jpg",
+      "source": {
+        "title": "File:Masala Vada-Home-AndhraPradesh-017.jpg",
+        "creator": "M N Swarna",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "page": "https://commons.wikimedia.org/wiki/File:Masala_Vada-Home-AndhraPradesh-017.jpg"
+      }
+    },
+    {
+      "id": "snacks-bajji",
+      "name": "Bajji",
+      "category": "Snacks",
+      "type": "Veg",
+      "path": "/menu-page/snacks-bajji.jpg",
+      "source": {
+        "title": "File:Vazhakkai Bajji with Tomato Ketchup from South India 03.jpg",
+        "creator": "Nizil Shah",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "page": "https://commons.wikimedia.org/wiki/File:Vazhakkai_Bajji_with_Tomato_Ketchup_from_South_India_03.jpg"
+      }
+    },
+    {
+      "id": "samosa-chaat",
+      "name": "Samosa Chaat",
+      "category": "Snacks",
+      "type": "Veg",
+      "path": "/menu-page/samosa-chaat.jpg",
+      "source": {
+        "title": "File:Samosa chaat.jpg",
+        "creator": "Arpita Kulkarni",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "page": "https://commons.wikimedia.org/wiki/File%3ASamosa_chaat.jpg"
+      }
+    },
+    {
+      "id": "gulab-jamun",
+      "name": "Gulab Jamun",
+      "category": "Desserts",
+      "type": "Veg",
+      "path": "/menu-page/gulab-jamun.jpg",
+      "source": {
+        "title": "File:Gulab Jamun with sheera.jpg",
+        "creator": "Sharath Prasad",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "page": "https://commons.wikimedia.org/wiki/File:Gulab_Jamun_with_sheera.jpg"
+      }
+    },
+    {
+      "id": "desserts-rasagulla",
+      "name": "Rasagulla",
+      "category": "Desserts",
+      "type": "Veg",
+      "path": "/menu-page/desserts-rasagulla.jpg",
+      "source": {
+        "title": "File:Rasagulla pot.jpg",
+        "creator": "Charles Haynes",
+        "license": "CC BY-SA 2.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+        "page": "https://commons.wikimedia.org/wiki/File%3ARasagulla_pot.jpg"
+      }
+    },
+    {
+      "id": "desserts-payasam",
+      "name": "Payasam",
+      "category": "Desserts",
+      "type": "Veg",
+      "path": "/menu-page/desserts-payasam.jpg",
+      "source": {
+        "title": "File:Carrot Payasam Kheer India Sweets Mithai September 2013.jpg",
+        "creator": "Divya Kudua",
+        "license": "CC BY 2.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+        "page": "https://commons.wikimedia.org/wiki/File%3ACarrot_Payasam_Kheer_India_Sweets_Mithai_September_2013.jpg"
+      }
+    },
+    {
+      "id": "desserts-carrot-halwa",
+      "name": "Carrot Halwa",
+      "category": "Desserts",
+      "type": "Veg",
+      "path": "/menu-page/desserts-carrot-halwa.jpg",
+      "source": {
+        "title": "File:Carrot gajar halwa with kheer India Sweets.jpg",
+        "creator": "Jing",
+        "license": "CC BY 2.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+        "page": "https://commons.wikimedia.org/wiki/File%3ACarrot_gajar_halwa_with_kheer_India_Sweets.jpg"
+      }
+    },
+    {
+      "id": "desserts-badam-halwa",
+      "name": "Badam Halwa",
+      "category": "Desserts",
+      "type": "Veg",
+      "path": "/menu-page/desserts-badam-halwa.jpg",
+      "source": {
+        "title": "File:Picture of Badam halwa.JPG",
+        "creator": "Nithyasrm",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "page": "https://commons.wikimedia.org/wiki/File%3APicture_of_Badam_halwa.JPG"
+      }
+    },
+    {
+      "id": "desserts-ice-cream",
+      "name": "Ice Cream",
+      "category": "Desserts",
+      "type": "Veg",
+      "path": "/menu-page/desserts-ice-cream.jpg",
+      "source": {
+        "title": "File:Strawberry ice cream dessert.jpg",
+        "creator": "Pål Berge",
+        "license": "CC BY 2.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+        "page": "https://commons.wikimedia.org/wiki/File%3AStrawberry_ice_cream_dessert.jpg"
+      }
+    },
+    {
+      "id": "chocolate-brownie",
+      "name": "Brownie",
+      "category": "Desserts",
+      "type": "Veg",
+      "path": "/menu-page/chocolate-brownie.jpg",
+      "source": {
+        "title": "File:Brownie IMG 001.jpg",
+        "creator": "Phadke09",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "page": "https://commons.wikimedia.org/wiki/File%3ABrownie_IMG_001.jpg"
+      }
+    },
+    {
+      "id": "desserts-sweet-pongal",
+      "name": "Sweet Pongal",
+      "category": "Desserts",
+      "type": "Veg",
+      "path": "/menu-page/desserts-sweet-pongal.jpg",
+      "source": {
+        "title": "File:Sweet pongal rice.jpg",
+        "creator": "No machine-readable author provided. Pamri assumed (based on copyright claims).",
+        "license": "Public domain",
+        "licenseUrl": "",
+        "page": "https://commons.wikimedia.org/wiki/File%3ASweet_pongal_rice.jpg"
+      }
+    },
+    {
+      "id": "beverages-filter-coffee",
+      "name": "Filter Coffee",
+      "category": "Beverages",
+      "type": "Veg",
+      "path": "/menu-page/beverages-filter-coffee.jpg",
+      "source": {
+        "title": "File:Foaming filter coffee.jpg",
+        "creator": "Charles Haynes",
+        "license": "CC BY-SA 2.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+        "page": "https://commons.wikimedia.org/wiki/File%3AFoaming_filter_coffee.jpg"
+      }
+    },
+    {
+      "id": "beverages-tea",
+      "name": "Tea",
+      "category": "Beverages",
+      "type": "Veg",
+      "path": "/menu-page/beverages-tea.jpg",
+      "source": {
+        "title": "File:Masala Chai.JPG",
+        "creator": "Miansari66",
+        "license": "Public domain",
+        "page": "https://commons.wikimedia.org/wiki/File%3AMasala_Chai.JPG"
+      }
+    },
+    {
+      "id": "beverages-badam-milk",
+      "name": "Badam Milk",
+      "category": "Beverages",
+      "type": "Veg",
+      "path": "/menu-page/beverages-badam-milk.jpg",
+      "source": {
+        "title": "File:A cup of chilled Badam milk.jpg",
+        "creator": "Thamizhpparithi Maari",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "page": "https://commons.wikimedia.org/wiki/File%3AA_cup_of_chilled_Badam_milk.jpg"
+      }
+    },
+    {
+      "id": "beverages-fresh-lime-juice",
+      "name": "Fresh Lime Juice",
+      "category": "Beverages",
+      "type": "Veg",
+      "path": "/menu-page/beverages-fresh-lime-juice.jpg",
+      "source": {
+        "title": "File:Refreshing lime juice (6491929191).jpg",
+        "creator": "McKay Savage from London, UK",
+        "license": "CC BY 2.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+        "page": "https://commons.wikimedia.org/wiki/File%3ARefreshing_lime_juice_(6491929191).jpg"
+      }
+    },
+    {
+      "id": "beverages-watermelon-juice",
+      "name": "Watermelon Juice",
+      "category": "Beverages",
+      "type": "Veg",
+      "path": "/menu-page/beverages-watermelon-juice.jpg",
+      "source": {
+        "title": "File:Watermelon Juice and Watermelon slice (52036486409).jpg",
+        "creator": "Ravi Talwar",
+        "license": "CC BY 2.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+        "page": "https://commons.wikimedia.org/wiki/File%3AWatermelon_Juice_and_Watermelon_slice_(52036486409).jpg"
+      }
+    },
+    {
+      "id": "beverages-mango-juice",
+      "name": "Mango Juice",
+      "category": "Beverages",
+      "type": "Veg",
+      "path": "/menu-page/beverages-mango-juice.jpg",
+      "source": {
+        "title": "File:Mangga gedong mango juice.JPG",
+        "creator": "Midori",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "http://creativecommons.org/licenses/by-sa/3.0/",
+        "page": "https://commons.wikimedia.org/wiki/File%3AMangga_gedong_mango_juice.JPG"
+      }
+    },
+    {
+      "id": "beverages-buttermilk",
+      "name": "Buttermilk",
+      "category": "Beverages",
+      "type": "Veg",
+      "path": "/menu-page/beverages-buttermilk.jpg",
+      "source": {
+        "title": "File:Buttermilk12.jpg",
+        "creator": "DeargDoom1991",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "http://creativecommons.org/licenses/by-sa/3.0/",
+        "page": "https://commons.wikimedia.org/wiki/File%3AButtermilk12.jpg"
+      }
+    },
+    {
+      "id": "cold-coffee",
+      "name": "Cold Coffee",
+      "category": "Beverages",
+      "type": "Veg",
+      "path": "/menu-page/cold-coffee.jpg",
+      "source": {
+        "title": "File:Cold Coffee F5.jpg",
+        "creator": "Tusharajitbose",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "page": "https://commons.wikimedia.org/wiki/File%3ACold_Coffee_F5.jpg"
+      }
+    },
+    {
+      "id": "lunch-vegetarian-meals",
+      "name": "Vegetarian Meals",
+      "category": "Lunch",
+      "type": "Veg",
+      "path": "/menu-page/lunch-vegetarian-meals.jpg",
+      "source": {
+        "title": "File:South Indian vegetarian thali served on a banana leaf. Hyderabad.jpg",
+        "creator": "Gill jassu",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "page": "https://commons.wikimedia.org/wiki/File%3ASouth_Indian_vegetarian_thali_served_on_a_banana_leaf._Hyderabad.jpg"
+      }
+    },
+    {
+      "id": "lunch-chicken-meals",
+      "name": "Chicken Meals",
+      "category": "Lunch",
+      "type": "Non-Veg",
+      "path": "/menu-page/lunch-chicken-meals.jpg",
+      "source": {
+        "title": "File:Chicken Thali Kolhapuri.jpg",
+        "creator": "Sureshkhole",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "page": "https://commons.wikimedia.org/wiki/File%3AChicken_Thali_Kolhapuri.jpg"
+      }
+    },
+    {
+      "id": "lunch-mutton-meals",
+      "name": "Mutton Meals",
+      "category": "Lunch",
+      "type": "Non-Veg",
+      "path": "/menu-page/lunch-mutton-meals.jpg",
+      "source": {
+        "title": "File:Mutton thali.jpg",
+        "creator": "Marajozkee",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "page": "https://commons.wikimedia.org/wiki/File%3AMutton_thali.jpg"
+      }
+    },
+    {
+      "id": "lunch-fish-meals",
+      "name": "Fish Meals",
+      "category": "Lunch",
+      "type": "Non-Veg",
+      "path": "/menu-page/lunch-fish-meals.jpg",
+      "source": {
+        "title": "File:Goan Fish Thali.jpg",
+        "creator": "Marajozkee",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "page": "https://commons.wikimedia.org/wiki/File%3AGoan_Fish_Thali.jpg"
+      }
+    },
+    {
+      "id": "lunch-egg-meals",
+      "name": "Egg Meals",
+      "category": "Lunch",
+      "type": "Non-Veg",
+      "path": "/menu-page/lunch-egg-meals.jpg",
+      "source": {
+        "title": "File:Egg Curry Thali.jpg",
+        "creator": "Amol Sinha",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "page": "https://commons.wikimedia.org/wiki/File%3AEgg_Curry_Thali.jpg"
+      }
+    },
+    {
+      "id": "beverages-rose-milk",
+      "name": "Rose Milk",
+      "category": "Beverages",
+      "type": "Veg",
+      "path": "/menu-page/beverages-rose-milk.jpg",
+      "source": {
+        "title": "File:Picture of Rose milk.JPG",
+        "creator": "Nithyasrm",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "page": "https://commons.wikimedia.org/wiki/File%3APicture_of_Rose_milk.JPG"
+      }
+    },
+    {
+      "id": "dinner-tandoori-roti",
+      "name": "Tandoori Roti",
+      "category": "Dinner",
+      "type": "Veg",
+      "path": "/menu-page/dinner-tandoori-roti.jpg",
+      "source": {
+        "title": "File:Tandoori Roti in clay oven.JPG",
+        "creator": "Kamalsahansi",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "page": "https://commons.wikimedia.org/wiki/File%3ATandoori_Roti_in_clay_oven.JPG"
+      }
+    },
+    {
+      "id": "dinner-chicken-shawarma-roll",
+      "name": "Chicken Shawarma Roll",
+      "category": "Dinner",
+      "type": "Non-Veg",
+      "path": "/menu-page/dinner-chicken-shawarma-roll.jpg",
+      "source": {
+        "title": "File:Spicy Chicken Shawarma Roll.jpg",
+        "creator": "Sannidhishetty",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "page": "https://commons.wikimedia.org/wiki/File%3ASpicy_Chicken_Shawarma_Roll.jpg"
+      }
+    },
+    {
+      "id": "dinner-butter-naan",
+      "name": "Butter Naan",
+      "category": "Dinner",
+      "type": "Veg",
+      "path": "/menu-page/dinner-butter-naan.jpg",
+      "source": {
+        "title": "File:Matar Paneer with Butter Naan.jpg",
+        "creator": "Ravi Dwivedi",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "page": "https://commons.wikimedia.org/wiki/File%3AMatar_Paneer_with_Butter_Naan.jpg"
+      }
+    },
+    {
+      "id": "dinner-vegetable-pulao",
+      "name": "Vegetable Pulao",
+      "category": "Dinner",
+      "type": "Veg",
+      "path": "/menu-page/dinner-vegetable-pulao.jpg",
+      "source": {
+        "title": "File:Vegetable Pulao as served in South India.jpg",
+        "creator": "Vardhankoshal",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "page": "https://commons.wikimedia.org/wiki/File%3AVegetable_Pulao_as_served_in_South_India.jpg"
+      }
+    },
+    {
+      "id": "dinner-egg-curry",
+      "name": "Egg Curry",
+      "category": "Dinner",
+      "type": "Non-Veg",
+      "path": "/menu-page/dinner-egg-curry.jpg",
+      "source": {
+        "title": "File:Egg curry pic.jpg",
+        "creator": "Ekabhishek",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "page": "https://commons.wikimedia.org/wiki/File%3AEgg_curry_pic.jpg"
+      }
+    }
+  ]
+}
